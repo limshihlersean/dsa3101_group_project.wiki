@@ -1,16 +1,3 @@
-# Table of Contents
-- [Homepage](#homepage)
-- [Upload Page](#upload-page)
-- [Update Page](#update-page)
-- [Competitor Analysis Page](#competitor-analysis-page)
-  - [Cable Car Price Analysis](#cable-car-price-analysis)
-  - [Standard Price Overview](#standard-price-overview)
-  - [Dynamic Pricing Chart](#dynamic-pricing-chart)
-  - [Local Discount](#local-discount)
-  - [Bundled Discounts](#bundled-discounts)
-- [Optimise Page](#optimise-page)
-- [Price Elasticity of Demand Page](#price-elasticity-of-demand-page)
-
 # Homepage
 
 The Homepage introduces our project and the new cable car model. It also has a link to Mount Faber Leisure Group if you wish to learn more about the company. On the left, there is a navigation tab that leads you to the different pages which will be introduced below. 
