@@ -59,3 +59,5 @@ When the user at the frontend wants to delete rows from the existing database, t
 If the user at the frontend wants to insert new rows to train their own data or make new visualizations to the existing database, they navigate to the “Insert” page and upload their files in the frontend. This will send a request from the frontend to the backend, containing rows that the user wants to insert in the form of an INSERT request. Upon receiving the request, we will validate the data sent over to the backend, checking that it meets the requirements of our database to maintain data integrity and for security. After verifying that the data has been validated, an SQL query will then be executed to insert the received data into the database.
 
 Through the Flask application, the database at the backend is able to seamlessly integrate with the frontend to interact with the database. 
+
+# API Integrations and Data Feeds
