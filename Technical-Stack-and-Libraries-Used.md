@@ -34,3 +34,5 @@
 Docker: Containerization technology used for packaging the frontend and backend components into isolated environments for deployment and scalability.
 
 Virtual Environment: Used for creating isolated Python environments to manage dependencies and ensure consistency across different environments.
+
+AWS: We utilized research.rlcatalyst website to deploy application on AWS EC2 Linux instance. Firstly, establishing a secure shell (SSH) connection to the EC2 instance. Then, we use secure copy (SCP) command to securely transfer our project from our local machine to the instance. After that, we proceed to run Docker on the EC2 instance by ensuring Docker is installed and running. Finally, we ran the command “docker-compose up”, which ran our dockerized project on the EC2 instance. By deploying our app, we are able to maintain security and control over the application while allowing authorized users 
