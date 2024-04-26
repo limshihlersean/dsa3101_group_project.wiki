@@ -72,6 +72,6 @@ In addition, we utilized the Git branching strategy. When the project was still 
 ## Deployment Strategy
 Our deployment process involves the usage of Git, GitHub and Docker to ensure smooth and reliable releases of new versions of both the front and backend. Both the frontend and backend are containerised using Docker. The Docker containers encapsulate the codes, runtime environments and dependencies which ensures a consistent environment, portability and to enable collaboration. Containerization allows us to package the entire application into lightweight, isolated containers which simplifies the deployment and ensures that the website functions correctly.
 
-
+We utilized research.rlcatalyst website to deploy application on AWS EC2 Linux instance. Firstly, establishing a secure shell (SSH) connection to the EC2 instance. Then, we use secure copy (SCP) command to securely transfer our project from our local machine to the instance. After that, we proceed to run Docker on the EC2 instance by ensuring Docker is installed and running. Finally, after navigating into the project folder, we run the command “docker-compose up”, which ran our dockerized project on the EC2 instance. By deploying our app, we are able to maintain security and control over the application while allowing authorized users to access and use its functionalities seamlessly.
 
 
