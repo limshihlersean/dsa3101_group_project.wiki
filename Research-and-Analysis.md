@@ -4,7 +4,15 @@ To gain a better understanding of competitors in the local and overseas market, 
 We collected information on both local and overseas competitors’ pricing strategies, product offerings, market positionings and how their prices have changed over time. This is to allow us to perform a comparative analysis to evaluate the competitors’ effective pricing strategies, evaluate these strategies and study their possible application to our website.
 
 ## Local Research
-MFLG is Singapore's only cable car provider so we could not use
+MFLG is Singapore’s only cable car provider and there are no other services that provide quite the same experience as MFLG’s cable cars. Whilst we cannot use other tourist attractions’ prices like Singapore Zoo and Gardens by the Bay for price prediction since they offer a completely different experience, duration, and service, analyzing pricing changes and strategies of these companies could still be extremely relevant and valuable for MFLG for a number of reasons:
+1) They could be complementary goods. 
+For example, a tourist visiting Universal Studios Singapore may choose to travel to Sentosa via MFLG’s cable cars. Analyzing pricing decisions of complementary goods can therefore be useful in estimating visitor demand, visitor willingness to pay, or perhaps even the possibility of exploring bundle deals together. 
+2) They could be substitute goods. 
+Whilst MFLG’s cable cars do not have extremely close substitutes that provide the same services, tourist attractions in Singapore are weak substitutes to each other. Analyzing pricing changes in substitute goods such as discounts or price drops may mean that MFLG should match price drops to avoid customers from choosing other attractions instead. 
+3) Demand Dynamics
+Since MFLG and other tourist attractions share a largely similar consumer pool, analyzing competitor prices can allow MFLG to understand the price sensitivities of their consumers. For example: If Gardens by The Bay increases prices by $5 and number of consumers remain relatively unchanged, this could possibly indicate to MFLG that their consumers are less price sensitive at that price range. While the price sensitivity of consumers to different attractions may vary, they still provide valuable insights on avenues that MFLG could explore to increase revenue.  
+
+We have therefore found and tabulated the ala-carte and bundle prices of all local tourist attractions in Singapore for competitor analysis. The references are found under the ‘References’ tab of this Wiki page.
 
 ## Overseas Research
 Since MFLG has the only cable car service in Singapore, we also looked into the overseas cable car attractions to understand their pricing strategies and allow MFLG to position itself competitively in the market. By analyzing how similar attractions in other countries price their ticket, we can help MFLG determine whether their pricing aligns with the industry standards and adjust accordingly to optimise their prices and remain competitive.
