@@ -2,10 +2,10 @@
 
 For a structured flow of the documentation, follow the order presented in this Table of Contents:
 
-- [Home](wiki/Home)
-- [User Manual](wiki/User-Manual)
-- [Project Understanding](wiki/Project-Understanding)
-- [Planning and Organization](wiki/Planning-and-Organization)
-- [Research and Analysis](wiki/Research-and-Analysis)
-- [Technical Implementation](wiki/Technical-Implementation)
-- [Frequently-Asked Questions (FAQs)](wiki/Frequently-Asked-Questions-(FAQs))
+- [Home](Home)
+- [User Manual](User-Manual)
+- [Project Understanding](Project-Understanding)
+- [Planning and Organization](Planning-and-Organization)
+- [Research and Analysis](Research-and-Analysis)
+- [Technical Implementation](Technical-Implementation)
+- [Frequently-Asked Questions (FAQs)](Frequently-Asked-Questions-(FAQs))
