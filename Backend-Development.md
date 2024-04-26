@@ -41,7 +41,7 @@ We collected data from MFLG’s competitors - mainly tourist attractions in Sing
 # Database
 
 ## Database Creation
-To store past and current data, we created a database in MySQL and established a connection to allow us to retrieve and insert data into it. 
+To store past and current data, we created a relational database in MySQL and established a connection to allow us to retrieve and insert data into it. 
 
 ## Database API Methods
 We needed to allow the frontend to access and interact with our database so that the users of the app are able to retrieve, insert and delete data. We used the Flask application to act as this bridge between the frontend and the database at the backend - providing a way for the frontend to communicate with the database and perform various operations. 
