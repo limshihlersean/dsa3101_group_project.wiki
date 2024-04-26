@@ -62,4 +62,16 @@ If the user at the frontend wants to insert new rows to train their own data or 
 
 Through the Flask application, the database at the backend is able to seamlessly integrate with the frontend to interact with the database. 
 
+# Version Control and Deployment
+
+## Version Control
+In our project, version control is managed using Git, a distributed version control system. Git is used in conjunction with GitHub, a cloud-based Git repository hosting service. Both Git and GitHub enable us to track the changes made to our frontend and backend codebases over time efficiently. This gave us a detailed history of modification for project tracking and allows us to revert to any previous versions if necessary to ensure project stability. We were also able to enable concurrent work which increases the efficiency of the project.
+
+In addition, we utilized the Git branching strategy. When the project was still in progress, we had many branches to work on our separate parts concurrently. For example, apart from the “main” branch, the backend team had their own branch and each page of the dashboard also had its own branch. We worked on the separate branches and tested the features. When everything was tested and the bugs were fixed, we merged the changes back into the “main” branch, which represents the stable production-ready code.
+
+## Deployment Strategy
+Our deployment process involves the usage of Git, GitHub and Docker to ensure smooth and reliable releases of new versions of both the front and backend. Both the frontend and backend are containerised using Docker. The Docker containers encapsulate the codes, runtime environments and dependencies which ensures a consistent environment, portability and to enable collaboration. Containerization allows us to package the entire application into lightweight, isolated containers which simplifies the deployment and ensures that the website functions correctly.
+
+
+
 
