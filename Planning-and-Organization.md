@@ -12,7 +12,7 @@
 # Risks and Mitigation
 
 **Risk 1:** There are technical complexities when it came to using the dashboard (e.g., they may not understand what inputs to change in the price optimization page/do not understand how to upload and update datasets)  
-**Mitigation:** To ensure the dashboard is user-friendly, we will conduct beta tests with users, gather feedback, and readjust the dashboard. This will aid in simplifying the dashboard interaction for MFLG's decision-makers, reducing the reliance on technical expertise.
+**Mitigation Strategy:** To ensure the dashboard is user-friendly, we will conduct beta tests with users, gather feedback, and readjust the dashboard. This will aid in simplifying the dashboard interaction for MFLG's decision-makers, reducing the reliance on technical expertise.
 
 **Risk 2:** We lacked publicly available data on the company and competitors’ pricing due to privacy issues, which may potentially affect the way our features are implemented.  
 **Mitigation Strategy:** In instances where data on overseas and local competitors were not readily available through manual scraping efforts, we made informed assumptions. The assumptions were based on industry knowledge and available market insights to ensure our dataset remained robust and comprehensive.
