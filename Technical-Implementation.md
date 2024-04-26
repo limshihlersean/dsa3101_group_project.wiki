@@ -49,7 +49,7 @@ This visualisation allows users to selectively examine the pricing strategies of
  
 By leveraging these insights, the users can strategically align their pricing with market standards, taking into account the economic differences reflected in the visualisation. This can aid in determining if their pricing strategy should be adjusted to either capitalise on higher willingness to pay in wealthier countries or to offer more competitive rates in less affluent regions to attract a larger customer base.
  
-5.1.3.2 Standard Pricing Overview:
+### Standard Pricing Overview:
  
 The "Standard Pricing Overview" visualisation is designed to provide an at-a-glance comparison of cable car fares across different demographic segments and competitors, both within Singapore and internationally. By utilising a bar chart format, it allows users to quickly identify how pricing for adults, children, and seniors differs among various attractions.
  
