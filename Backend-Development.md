@@ -46,6 +46,8 @@ To store past and current data, we created a database in MySQL and established a
 ## Database API Methods
 We needed to allow the frontend to access and interact with our database so that the users of the app are able to retrieve, insert and delete data. We used the Flask application to act as this bridge between the frontend and the database at the backend - providing a way for the frontend to communicate with the database and perform various operations. 
 
+![data_flows drawio](https://github.com/limshihlersean/dsa3101_group_project/assets/98541932/7120d7c9-13e3-457a-8ce9-793594ae2862)
+
 **Retrieve Data (GET METHOD):**
 
 When the user at the frontend wants to see required data in a specified table, they navigate to the “Update” page in the frontend to see data in that particular table. This will send a request from the frontend to the backend through Flask in the form of a GET request. An SQL query will then be executed and required data will be fetched. 
@@ -60,5 +62,4 @@ If the user at the frontend wants to insert new rows to train their own data or 
 
 Through the Flask application, the database at the backend is able to seamlessly integrate with the frontend to interact with the database. 
 
-# API Integrations and Data Feeds
-![data_flows drawio](https://github.com/limshihlersean/dsa3101_group_project/assets/98541932/7120d7c9-13e3-457a-8ce9-793594ae2862)
+
