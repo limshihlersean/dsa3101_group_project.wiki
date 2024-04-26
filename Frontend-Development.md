@@ -90,3 +90,41 @@ Parameters are prominently displayed on the main interface, utilizing the availa
 The page is designed to optimize pricing of the new cable car by evaluating how changes in price impact the quantity sold. This section features an interface allowing the selection of customer segments based on citizenship status and age group. The filtered dataset then informs a demand curve, visualized as a graph showing the relationship between price and quantity. The analysis identifies the Price Elasticity of Demand (PED) at various price levels, pinpointing where demand is most sensitive to price changes.
  
 The identified "Closest PED" value, along with the corresponding price, guides the decision for setting prices. The data-driven approach of this tool ensures that pricing strategies are not based on intuition but on quantifiable metrics, allowing MFLG to make informed pricing decisions aligned with market dynamics.
+
+# Evaluation of Dashboard Overtime
+
+## Initial Wireframess
+
+When we were beginning to create our dashboard, our first draft features were also the same as our final product, Data Input Interface, Competitor Analysis Page and Price Optimised Page. We created the wireframe using Figma, to get a firsthand look of how the dashboard may look. 
+
+
+For the Data Input Interface, we imagined a page that allows the user to view the datasets as and when needed. There will be a “Browse to Upload” button to click that allows you to select the desired file from your local device. In addition, you can delete the data that you do not wish to see in the dataset anymore.
+
+
+For the Competitor Analysis Page, we wanted the users to easily view the existing competitors such as an overview of their products, their marketing strategies, pricing strategies. As such, we wanted to use a variety of visualizations such as bar charts (comparative pricing analysis), line graphs (dynamic pricing)  and pie charts (local discount and bundle discount proportions) to aid in the analysis. 
+
+
+For the Price Optimised Page, we wanted an interactive page that allows users to filter various conditions such as seasonal monsoons, peak and off-peak seasons, time, and number of customers to simulate different scenarios. The optimized prices will appear based on the varying conditions. Users can choose to use this feature on the two types of cable cars, the current existing version or the new generation cable car. 
+
+## Design Evolution
+
+From there, we created six iterations of our dashboard and conducted five rounds of interview with two test users, in addition to one feedback session from the roadshow. This helped to gather thoughts and opinions on our dashboard. With each interview, the dashboard started to develop and change to form the high-fidelity design that we wanted in our dashboard.
+
+
+As a lot of time was spent on creating our datasets, the frontend did not have much time left to build our dashboard. As such, the frontend team decided to try using Streamlit, a python library. The use of Streamlit removed the need for HTML, CSS, or JavaScript. With Streamlit, we were able to prototype and iterate over ideas quickly since it abstracted away much of the complexity of traditional web development. In addition, Streamlit seamlessly integrates with popular Python data libraries like Pandas, and Altair, allowing the team to create dynamic and interactive data visualizations with minimal code. 
+
+
+## Interviewee Backgrounds:
+Test User 1: User 1 is a Sales Manager in an Engineering Firm. He has experience using PowerBI and is in charge of setting sales goals in the company.
+Test User 2: User 2 is a Computer Science Major Student. He has experience constructing dashboards, both front- and back-end. He has also interned as a business analyst.
+
+## Dashboard Iteration Log
+
+| Iteration | Date   | Development Details                                                                                                                                                                       | User Feedback and Reactions                                                                                                                                                                         |
+|-----------|--------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1: Basic Competitor Analysis Dashboard** | 1/4/24 | **Features Implemented:** Initial dashboard setup with a single Competitor Analysis Page. **Technologies Used:** Pyplot for static graphics. **Design Choices:** Limited to three basic visualizations. | **User 1:** Appreciated aesthetic appeal but criticized lack of interactivity. **User 2:** Dissatisfied with static graphs and absence of filtering capabilities. Disliked pie chart for pricing.   |
+| **2: Enhanced Interactivity and Filtering** | 5/4/24 | **Features Implemented:** Added a Price Optimised Page and filtering function. Transitioned to Altair for interactive visualizations and Streamlit for dynamic filtering. **Design Choices:** Upgraded to four visualizations. | **User 1:** Valued new filtering functionality but noted issues with filter chaining. **User 2:** Liked interactivity and recommended deeper insights into overseas competition.                          |
+| **3: Dashboard Expansion and Functional Refinement** | 11/4/24 | **Features Implemented:** Expanded to four pages, added specific Price Optimised pages for different models, linked front and back end via API, added a Cable Car Analysis scatterplot. **Technologies Used:** Enhanced use of Altair. **Design Choices:** Increased visualizations and resolved filter issues. | **User 1:** Liked additional visualization but found Data Input and Update page cluttered. **User 2:** Praised segregation of price optimization and echoed need for clearer functionality separation.  |
+| **4: Structural Optimization** | 15/4/24 | **Features Implemented:** Introduced structured layout with five distinct pages for different functions. **Technologies Used:** Enhanced data handling and UI organization. **Design Choices:** Designed each page for specific interactions. | **User 1:** Approved new layout but suggested adding a home page. **User 2:** Reported formatting issues and found an error message with unchosen categories.                                        |
+| **5: Roadshow Refinement** | 17/4/24 | **Features Implemented:** Fixed error message, introduced a Home page. **Technologies Used:** Continued use of Altair and Streamlit. **Design Choices:** Did not resolve formatting issues before the roadshow. | **General Feedback:** Users emphasized the need for accurate unit and decimal place formatting, less cluttered Competitor Analysis page, and a preference for a darker theme.                       |
+| **6: Final Implementation and Branding Alignment** | 18/4/24 | **Features Implemented:** Reorganized Competitor Analysis page, integrated corporate branding colors, adopted a dark theme, standardized units and decimal places. **Technologies Used:** Enhanced visual appeal and interaction. **Design Choices:** Aligned with corporate branding and user comfort. | **Test Users:** Changes well-received, highlighting a less confusing and more aesthetically pleasing UI. They appreciated the embodiment of corporate identity.                                     |
