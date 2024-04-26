@@ -13,4 +13,4 @@ For a structured flow of the documentation, follow the order presented in this T
   - [Future Improvements](Future-Improvements)
 - [User Manual](User-Manual)
 - [Frequently-Asked Questions (FAQs)](Frequently-Asked-Questions-(FAQs))
-
+- [References](References)
